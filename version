@@ -1,0 +1,9 @@
+1.3
+md5=fa4ca41fff316aae46ab06e7e624941e
+- History: one block per test, two columns
+- Space Grotesk font bundled in the plugin
+- Gauge frames built once, in the background
+- No UI stall while the gauge animates
+- Test sockets closed on every retry
+- Centred narrow buttons with colour dots
+- Version in the header, RAM freed on exit
